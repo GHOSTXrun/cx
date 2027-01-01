@@ -1,3 +1,4 @@
+const siteRoot=new URL('../',import.meta.url).pathname;
 import {$,all,text,show,fmt,copy,mode,speed,explorer} from './common.js'
 import {INDEX,PROGRAM,fetchReceipt,check} from '../protocol.js'
 const info={burn:'Proposed: a burn would qualify for seven days. The calculator does not destroy tokens.',nft:'The collection is a design catalog. No NFT boost is active.',days:'Six qualifying rounds on a UTC day add 3% during the next week, up to 20%.',hold:'The proposed holding rule is inactive. You do not need any mainnet tokens.'}
@@ -19,7 +20,7 @@ for(const id of ['payTokens','paySol'])$(id).onclick=()=>{
  text('payNote',id==='payTokens'?'Proposed cost per mint: 50,000 tokens.':'Proposed SOL route: buy the 50,000 tokens first. Live quotes require a verified market.')
 }
 $('payTokens').click()
-show('get',true);$('get').onclick=()=>location.assign('/cx/whitepaper/#burning')
+show('get',true);$('get').onclick=()=>location.assign(siteRoot+'whitepaper/#burning')
 $('burnForm').onsubmit=e=>{
  e.preventDefault();const input=$('amount').value.trim(),n=Number(input.replaceAll(',',''))
  text('burnStatus',/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(input)&&Number.isSafeInteger(n)&&n>0?fmt(n**.75)+' weight units · proposal only. No tokens moved.':'Use a positive whole number of tokens.')
@@ -53,7 +54,7 @@ $('file').onchange=async()=>{
 }
 function bench(id){
  return new Promise(resolve=>{
-  const w=new Worker('/cx/worker.js',{type:'module'})
+  const w=new Worker(siteRoot+'worker.js',{type:'module'})
   const finish=v=>{clearTimeout(timer);w.terminate();resolve(v)}
   const timer=setTimeout(()=>finish(0),6000)
   w.onmessage=({data})=>{if(data.ready)w.postMessage({bench:id});if(data.bench)finish(data.rate)}

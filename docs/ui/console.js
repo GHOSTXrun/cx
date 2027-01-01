@@ -1,3 +1,4 @@
+const siteRoot=new URL('../',import.meta.url).pathname;
 import {Block} from '../block.js'
 import {BITS,CAP,ROUND,DAY,bytes,challenge,check,rpc,head,receiptTx,hex} from '../protocol.js'
 import {$,text,show,get,save,fmt,short,speed,row,table,utc,now,el,link,explorer} from './common.js'
@@ -57,7 +58,7 @@ async function start(){
  s.timer=setTimeout(()=>stop(s.found?'Batch ready. See Proof notebook.':'No proof this time. Try again.'),20000)
  const job={id:1,challenge:seed,miner:bytes(k),bits:BITS}
  const worker=gpu=>{
-  const w=new Worker(gpu?'/cx/gpu.js':'/cx/worker.js',{type:'module'});s.workers.push(w)
+  const w=new Worker(gpu?siteRoot+'gpu.js':siteRoot+'worker.js',{type:'module'});s.workers.push(w)
   w.onerror=()=>stop('Worker failed. Retry with one CPU thread.')
   w.onmessage=async({data:m})=>{
    if(session!==s)return

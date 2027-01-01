@@ -3,7 +3,7 @@ from pathlib import Path
 from preview import Pages,ThreadingHTTPServer
 from playwright.sync_api import sync_playwright
 if '--remote' in sys.argv:
- root='https://testhash.xyz/'
+ root='https://violethash.run/'
 else:
  server=ThreadingHTTPServer(('127.0.0.1',0),Pages)
  threading.Thread(target=server.serve_forever,daemon=True).start()

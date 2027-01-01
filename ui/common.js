@@ -1,3 +1,4 @@
+const siteRoot=new URL('../',import.meta.url).pathname;
 export const $=id=>document.getElementById(id),all=s=>Array.from(document.querySelectorAll(s))
 export const text=(id,value)=>{if($(id))$(id).textContent=value}
 export const show=(id,yes)=>{if($(id))$(id).hidden=!yes}
@@ -21,10 +22,10 @@ export function table(id,rows,empty){
 export const get=(k,empty)=>{try{return JSON.parse(localStorage.getItem('testhash.1.'+k))??empty}catch{return empty}}
 export const save=(k,v)=>{try{localStorage.setItem('testhash.1.'+k,JSON.stringify(v))}catch{text('mineStatus','Storage blocked. Export before leaving.')}}
 export const explorer=s=>link('Explorer ↗','https://explorer.solana.com/tx/'+s+'?cluster=testnet')
-export const addressLink=w=>link(short(w),'/cx/profile/?wallet='+w)
+export const addressLink=w=>link(short(w),siteRoot+'profile/?wallet='+w)
 export const mode=document.documentElement.dataset.at
 export async function copy(b,s){const old=b.textContent;try{await navigator.clipboard.writeText(s);b.textContent='Copied'}catch{b.textContent='Select text to copy'}setTimeout(()=>b.textContent=old,1600)}
-export const receiptRow=p=>row(utc(p.time),addressLink(p.wallet),link(short(p.hash),'/cx/how/?sig='+p.sig+'#verify'),explorer(p.sig))
+export const receiptRow=p=>row(utc(p.time),addressLink(p.wallet),link(short(p.hash),siteRoot+'how/?sig='+p.sig+'#verify'),explorer(p.sig))
 export function graph(id,list){
  const d=$(id);if(!d)return
  if(!list.length){d.textContent='No verified activity in this period.';return}
