@@ -1,0 +1,34 @@
+{
+  "name": "TestHash design #7",
+  "image": "7.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Normal"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.25"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Moss"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Blush"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Ice"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Dark"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Cactus"
+    }
+  ]
+}

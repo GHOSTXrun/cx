@@ -1,0 +1,34 @@
+{
+  "name": "TestHash design #28",
+  "image": "28.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Normal"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.25"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Graphite"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Blush"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Dark"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Power box"
+    }
+  ]
+}

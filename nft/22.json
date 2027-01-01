@@ -1,0 +1,34 @@
+{
+  "name": "TestHash design #22",
+  "image": "22.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Normal"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.25"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Rose"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Blush"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Pink"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Dark"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Coffee"
+    }
+  ]
+}

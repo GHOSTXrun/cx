@@ -1,0 +1,38 @@
+{
+  "name": "TestHash design #27",
+  "image": "27.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.5"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Sky"
+    },
+    {
+      "trait_type": "Second body",
+      "value": "Moss"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Blush"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Pink"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Dark"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Antennas"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "TestHash design #26",
+  "image": "26.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Normal"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.25"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Brick"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mist"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Ice"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "White"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Cat"
+    }
+  ]
+}

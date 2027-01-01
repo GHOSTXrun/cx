@@ -1,0 +1,34 @@
+{
+  "name": "TestHash design #12",
+  "image": "12.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x2"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Night"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Plain"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Crown"
+    }
+  ]
+}
