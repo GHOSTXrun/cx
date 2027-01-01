@@ -42,21 +42,21 @@ function fan(x,y,r,spin,phase){
 }
 function rig(x,y,i){
  const dir=i<2?-1:1,dx=dir*(i===1||i===2?36:52),dy=-23;
- const accent=['#c48244','#667753','#997141','#566b63'][i],shade=dir<0?'#8f7d5b':'#796b52';
+ const accent=['#913cf9','#b655ee','#7b5ffc','#ca69ed'][i],shade=dir<0?'#7955a4':'#69428f';
  const width=158,h=[144,157,157,144][i],a=x-width/2,b=a+width,v=y-h,edge=dir<0?a:b;
  rect(a+Math.min(dx,0)-4,y-23,width+Math.abs(dx)+12,29,'#2b1a10ab');
  rect(a+7,y-3,24,8,'#302b1e');rect(b-30,y-3,24,8,'#302b1e')
  const port=edge+dx, py=v+36;
- wire([[port,py],[port+dir*11,py],[port+dir*16,py+7],[port+dir*16,y-16],[port+dir*10,y-6],[port-dir*24,y-6]],'#4b4132',6)
+ wire([[port,py],[port+dir*11,py],[port+dir*16,py+7],[port+dir*16,y-16],[port+dir*10,y-6],[port-dir*24,y-6]],'#593478',6)
  polygon(shade,[edge,v],[edge+dx,v+dy],[edge+dx,y+dy],[edge,y]);
- for(let z=10;z<h-7;z+=5)line(z<50?'#6e5d41':'#554733',2,[edge+dir*5,v+z],[edge+dx-dir*3,v+dy+z])
- for(let z of [0,dx*.72,dx*.91])rect(edge+z-2,v+z/dx*dy,4,h,'#998660');
- polygon('#d4be91',[a,v],[a+dx,v+dy],[b+dx,v+dy],[b,v]);
- for(let k=0;k<19;k++){let left=a+10+k*5;line('#62563e',3,[left,v-4],[left+dx*.65,v-19]);line('#e7d3a7',1,[left+2,v-4],[left+dx*.65+2,v-19])}
- rect(a,v,width,h,'#554531');rect(a,v,width-3,h-3,'#a59372');rect(a+2,v+2,width-8,h-7,'#bcaa86');rect(a,v,width,3,'#f1dfb6');
- rect(a+2,v+4,3,h-11,'#d7c298');rect(a+6,v+8,width-14,32,'#706148');rect(a+7,v+9,width-16,29,'#d2bf9b');
- rect(a+12,v+13,65,21,'#75684c');rect(a+13,v+14,64,19,'#262e21');rect(a+15,v+16,60,15,'#3c4c30')
- label(a+19,v+27,'TH / 0'+(i+1),'#d1f29c',11);
+ for(let z=10;z<h-7;z+=5)line(z<50?'#624583':'#4d3566',2,[edge+dir*5,v+z],[edge+dx-dir*3,v+dy+z])
+ for(let z of [0,dx*.72,dx*.91])rect(edge+z-2,v+z/dx*dy,4,h,'#8f66be');
+ polygon('#d2adfb',[a,v],[a+dx,v+dy],[b+dx,v+dy],[b,v]);
+ for(let k=0;k<19;k++){let left=a+10+k*5;line('#5b3d75',3,[left,v-4],[left+dx*.65,v-19]);line('#ead0ff',1,[left+2,v-4],[left+dx*.65+2,v-19])}
+ rect(a,v,width,h,'#4c335f');rect(a,v,width-3,h-3,'#9269ba');rect(a+2,v+2,width-8,h-7,'#af84d9');rect(a,v,width,3,'#e9ccff');
+ rect(a+2,v+4,3,h-11,'#cea9f6');rect(a+6,v+8,width-14,32,'#706148');rect(a+7,v+9,width-16,29,'#c7a0ee');
+ rect(a+12,v+13,65,21,'#75684c');rect(a+13,v+14,64,19,'#231631');rect(a+15,v+16,60,15,'#423059')
+ label(a+19,v+27,'VH / 0'+(i+1),'#eac0ff',11);
  rect(a+84,v+14,24,18,'#998565');rect(a+86,v+16,20,13,'#372b1e')
  for(let t=0;t<6;t++)rect(a+89+t*2.7,v+17,1,4,'#bd9b4d');
  rect(a+112,v+14,32,18,'#b2a07d');rect(a+114,v+16,28,14,'#433c2c')
@@ -65,7 +65,7 @@ function rig(x,y,i){
  for(let z=0;z<2;z++)fan(a+42+z*72,v+80,33,i%2?1:-1,i+z*3.2)
  const base=v+117;
  for(let k=0;k<3+(i===1||i===2?2:0);k++)rect(a+12,base+k*5,77,2,'#24251f')
- rect(a+95,base,49,13,accent);label(a+99,base+10,'TESTHASH','#ffebbf',8)
+ rect(a+95,base,49,13,accent);label(a+99,base+10,'VIOLET','#f6e4ff',8)
  for(let k=0;k<4;k++){rect(a+10+k*40,y-8,3,3,'#685941');rect(a+10+k*40,y-8,2,1,'#dfceaf')}
  grain(a,v,width,h)
  // Switching power supply, handle and two insulated cable bundles.

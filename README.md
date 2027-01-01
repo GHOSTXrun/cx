@@ -1,6 +1,6 @@
-# TestHash
+# VioletHash
 
-[Desktop](https://testhash.xyz/) · [Console](https://testhash.xyz/#console) · [Protocol](https://testhash.xyz/whitepaper/) · [X](https://x.com/testhashrun)
+[Desktop](https://ghostxrun.github.io/cx/) · [Console](https://ghostxrun.github.io/cx/#console) · [Protocol](https://ghostxrun.github.io/cx/whitepaper/) · [X](https://x.com/testhashrun)
 
 TestHash is a personal browser computing experiment with a Solana Testnet receipt reader. The standalone operator handles a limited mainnet reward pilot. There is no mainnet token approval, active marketplace or entitlement to rewards. TestHash does not mine SOL. Testnet may reset.
 

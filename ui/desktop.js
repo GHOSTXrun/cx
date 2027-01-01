@@ -81,7 +81,7 @@ if(by('machineGrid')){
   selected=pool.indexOf(item)
   const id=item.dataset.model,image=modal.querySelector('img'),props=modal.querySelector('.props')
   image.src=item.querySelector('img').src;image.alt='Machine #'+id
-  modal.querySelector('b').textContent='TestHash · Machine #'+id
+  modal.querySelector('b').textContent='VioletHash · Machine #'+id
   props.textContent='Reading parts…'
   if(!modal.open)modal.showModal()
   try{

@@ -14,7 +14,7 @@ function install(bench,solo){
  const sun=new T.DirectionalLight(0xffefdd,1.69)
  sun.position.set(-5,9,6);scene.add(sun)
  const rim=new T.DirectionalLight(0xffe6c0,1.48);rim.position.set(4,5,-3);scene.add(rim)
- const cube=new T.BoxGeometry(),dark=0x322b25,black=0x191b16,sand=0xbda782,trim=0x77654d,cream=0xd6c198
+ const cube=new T.BoxGeometry(),dark=0x2b1b3a,black=0x181020,sand=0xa77ad5,trim=0x644584,cream=0xd5b1fb
  const mats=new Map()
  function group(parent,x=0,y=0,z=0){let g=new T.Group();parent.add(g);g.position.set(x,y,z);return g}
  function obj(p,geo,c,x,y,z){
@@ -58,7 +58,7 @@ function install(bench,solo){
   }
   p.add(new T.Mesh(g,matte))
  }
- const fans=[],heads=[],eyes=[],rotations=[.38,.19,-.25,-.42],colors=[0xb96336,0x697954,0xb8803f,0x537878]
+ const fans=[],heads=[],eyes=[],rotations=[.38,.19,-.25,-.42],colors=[0x943dff,0xb655ee,0x7b5ffc,0xca69ed]
  function fan(p,x){
   const g=group(p,x,1.31,1.12)
   box(g,dark,0,0,0,1.37,1.37,.14);disc(g,black,0,0,.08,.655,.1)
@@ -89,17 +89,17 @@ function install(bench,solo){
    box(base,dark,s*1.19,.12,0,.51,.24,2.05)
    box(base,accent,s*1.19,.21,0,.53,.07,2.08)
    box(base,trim,s*1.575,1.3,0,.125,1.98,2.05)
-   for(let j=0;j<11;j++)box(base,0x634e3d,s*1.65,.54+j*.148,0,.13,.072,1.96)
+   for(let j=0;j<11;j++)box(base,0x60447c,s*1.65,.54+j*.148,0,.13,.072,1.96)
   }
   box(base,sand,0,1.3,0,3.15,2.1,2.16);box(base,cream,0,2.29,0,3.34,.18,2.28)
   box(base,trim,0,.46,1.1,2.83,.25,.1)
   for(let j=0;j<12;j++)box(base,black,-1.26+j*.135,.45,1.16,.069,.155,.04)
-  label(base,'TH / 0'+(i+1),.88,.456,1.17,.94,.227)
+  label(base,'VH / 0'+(i+1),.88,.456,1.17,.94,.227)
   if(solo){
-   lamp=new T.Mesh(cube,new T.MeshBasicMaterial({color:0x645548}))
+   lamp=new T.Mesh(cube,new T.MeshBasicMaterial({color:0x513a60}))
    base.add(lamp);lamp.position.set(.72,2.137,1.111);lamp.scale.set(.11,.11,.065)
   }
-  for(let j=solo?1:0;j<5;j++)box(base,j===i?0xadce6c:dark,.72+j*.156,2.137,1.1,.09,.09,.052)
+  for(let j=solo?1:0;j<5;j++)box(base,j===i?0xd094ff:dark,.72+j*.156,2.137,1.1,.09,.09,.052)
   box(base,accent,-.92,2.15,1.1,.94,.095,.07)
   fan(base,-.702);fan(base,.702)
   box(base,dark,0,2.5,0,1.65,.34,1.28)
@@ -109,12 +109,12 @@ function install(bench,solo){
   box(head,cream,0,1.55,0,2.92,.095,1.95)
   box(head,trim,0,.78,.975,2.736,1.414,.13)
   box(head,dark,0,.78,1.052,2.59,1.31,.09)
-  box(head,0x1c251e,0,.805,1.11,2.42,1.14,.067)
-  box(head,0x35392e,0,1.27,1.151,2.25,.068,.02)
+  box(head,0x1b1026,0,.805,1.11,2.42,1.14,.067)
+  box(head,0x412b52,0,1.27,1.151,2.25,.068,.02)
   let gaze=group(head,0,.75,1.175);eyes.push(gaze)
   for(let s of [-1,1]){
-   box(gaze,0xcfffbd,s*.528,0,0,.236,.545,.056)
-   box(gaze,0xf3ffdf,s*.528,.2,.035,.185,.082,.02)
+   box(gaze,0xeba4ff,s*.528,0,0,.236,.545,.056)
+   box(gaze,0xffe0ff,s*.528,.2,.035,.185,.082,.02)
    for(let j=0;j<6;j++)box(head,dark,1.459*s,.61+j*.136,-.32,.045,.077,.976)
   }
   for(let j=0;j<7;j++)box(head,trim,sign*(.2+.133*j),1.606,-.259,.072,.033,1)
@@ -148,7 +148,7 @@ function install(bench,solo){
    const dt=lastT===null?0:Math.min(.1,Math.max(0,t-lastT))
    lastT=t
    const working=bench.classList.contains('working')
-   lamp.material.color.setHex(working?0xaaff7a:0x645548)
+   lamp.material.color.setHex(working?0xe1a8ff:0x513a60)
    rotorSpeed+=((working?13:0)-rotorSpeed)*(1-Math.exp(-dt*4))
    spin+=dt*rotorSpeed
    const turn=pointer?(pointer.x-.5)*.42:Math.sin(t*.61)*.054

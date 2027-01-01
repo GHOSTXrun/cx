@@ -12,12 +12,12 @@ for route,title in names.items():
     folder.mkdir(exist_ok=True)
     paper=route=='/whitepaper'
     s=read('templates/paper.html' if paper else 'templates/main.html')
-    bar=f'<div class="shell winbar workbar">{icon(icons[list(names).index(route)])}<b>TestHash · {title}</b><a href="/" title="Return to desktop">{icon("close",16)}</a></div>'
+    bar=f'<div class="shell winbar workbar">{icon(icons[list(names).index(route)])}<b>VioletHash · {title}</b><a href="/" title="Return to desktop">{icon("close",16)}</a></div>'
     extra=library().replace('data-page="nfts market"',f'data-page="{route[1:]}"') if route in ['/market','/nfts'] else ''
     if paper:
         s=s.replace('@@PAPER@@',read('templates/protocol.html'))
     elif route!='/':
-        s=s.replace('<title>TestHash</title>',f'<title>{title} · TestHash</title>').replace('https://testhash.xyz/"','https://testhash.xyz'+route+'/"')
+        s=s.replace('<title>VioletHash</title>',f'<title>{title} · VioletHash</title>').replace('https://testhash.xyz/"','https://testhash.xyz'+route+'/"')
     s=s.replace('@@BAR@@',bar).replace('@@DESKTOP@@',desk() if route=='/' else '').replace('@@EXTRA@@',extra)
     s=s.replace("worker-src 'none'","worker-src 'self'").replace("script-src 'self'","script-src 'self' 'wasm-unsafe-eval'").replace("connect-src 'self'","connect-src 'self' https://api.testnet.solana.com https://solana-rpc.publicnode.com https://api.dexscreener.com https://raw.githubusercontent.com/cianmanrun/TestHash/verified-ledger/ https://api.github.com/repos/cianmanrun/TestHash/contents/token.json https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385/sse https://raw.githubusercontent.com/cianmanrun/TestHash/token-config/")
     s=s.replace('</head>','<link rel="stylesheet" href="/ui/live.css"></head>')
