@@ -2,7 +2,7 @@
 import {execFileSync} from 'node:child_process'
 import {readFileSync,writeFileSync,rmSync} from 'node:fs'
 import {PublicKey} from '@solana/web3.js'
-const arg=process.argv[2],branch='token-config',repo='cianmanrun/TestHash'
+const arg=process.argv[2],branch='token-config',repo='GHOSTXrun/cx'
 if(!arg||!(arg==='TBA'||(/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(arg)&&new PublicKey(arg).toBase58()===arg))){
  throw Error('Usage: node tools/set-ca.mjs PUBLIC_MINT_OR_TBA')
 }
@@ -43,7 +43,7 @@ const start=Date.now()
 async function invalidate(){
  for(let i=0;i<3;i++){
   try{
-   const r=await fetch('https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385',{
+   const r=await fetch('https://ntfy.sh/th-cfg-violethash-cx-1bd9a357dfe04f14',{
     method:'POST',body:'invalidate-v1',headers:{Cache:'no',Firebase:'no'},signal:AbortSignal.timeout(5500)
    })
    if(r.ok)return true

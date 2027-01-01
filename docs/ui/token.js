@@ -1,6 +1,6 @@
 // One public record. This module never receives GitHub credentials or trusts a remote URL.
 import {short,text} from './common.js'
-const endpoint='https://raw.githubusercontent.com/cianmanrun/TestHash/token-config/token.json'
+const endpoint='https://raw.githubusercontent.com/GHOSTXrun/cx/token-config/token.json'
 let revision=0,running=false,timer,delay=30000,mint=null
 const labels=document.querySelectorAll('[data-ca]')
 function render(config){
@@ -13,7 +13,7 @@ function render(config){
  document.documentElement.dataset.tokenRevision=revision
  for(const b of labels){
   b.disabled=!mint
-  b.textContent=mint?'CA '+short(mint)+' ⧉':'CA  TBA'
+  b.textContent=mint?'CA '+short(mint)+' ⧉':'CA： TBA'
   b.title=mint?'Click to copy '+mint:'Contract address not announced'
   b.setAttribute('aria-label',b.title)
   b.onclick=async()=>{
@@ -35,10 +35,10 @@ function render(config){
  document.dispatchEvent(new Event('mint-ready'))
 }
 
-const source='https://api.github.com/repos/cianmanrun/TestHash/contents/token.json?ref=token-config'
-const topic='https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385'
+const source='https://api.github.com/repos/GHOSTXrun/cx/contents/token.json?ref=token-config'
+const topic='https://ntfy.sh/th-cfg-violethash-cx-1bd9a357dfe04f14'
 let stream,lastHint=0,rerun=false,queued,lastDirect=0
-const key='TestHash.ca.v1'
+const key='violethash-cx-TestHash.ca.v1'
 function cached(){
  try{
   const rec=JSON.parse(sessionStorage.getItem(key))

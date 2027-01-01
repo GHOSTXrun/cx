@@ -15,7 +15,7 @@ def desk():
     hovers=''.join(f'<a href="{link(r)}" aria-label="{names[r]}" class="station"><span>{icon(icons[list(names).index(r)],18)} {names[r]}</span></a>' for r in ['/','/market','/ranking','/analytics'])
     return f'''<div id="desktop" class="shell">
       <div class="shortcuts">{shortcuts}</div>
-      <div class="quick"><a href="https://x.com/testhashrun" target="_blank" rel="noopener" class="key xbtn" title="VioletHash on X" aria-label="VioletHash on X"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+      <div class="quick"><a href="https://x.com/VioletHashrun" target="_blank" rel="noopener" class="key xbtn" title="VioletHash on X" aria-label="VioletHash on X"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
       <button class="key" data-address>{icon('wallet',24)} Connect wallet</button></div>
       <div class="rigscroll"><div class="bench"><canvas id="benchArt" width="1000" height="334" aria-hidden="true"></canvas>{hovers}</div></div>
       <button class="key shift" aria-label="Next mining machine">{icon('next',16)}</button>
@@ -23,14 +23,14 @@ def desk():
       <div class="splash"><canvas id="mast" width="520" height="156" aria-hidden="true"></canvas><div class="splash-brand"><img src="/ui/violethash-transparent.png" alt="" width="64" height="64"><strong>VioletHash</strong></div></div>
       <div class="intro"><p>Mine in your browser.<br>Publish proofs on Solana Testnet.</p>
         <div class="keys"><a class="key primary" href="#console">{icon('computer',22)} Open miner</a><a class="key" href="{link('/payouts')}">{icon('trophy',22)} Payouts</a></div>
-        <div class="links"><button type="button" class="ca" data-ca disabled>CA &nbsp; TBA</button><a href="{link('/whitepaper')}">White paper</a><a data-pump href="https://pump.fun/" target="_blank" rel="noopener">Pump.fun</a></div>
+        <div class="links"><button type="button" class="ca" data-ca disabled>CA： TBA</button><a href="{link('/whitepaper')}">White paper</a><a data-pump href="https://pump.fun/" target="_blank" rel="noopener">Pump.fun</a></div>
       </div></div>
     </div>'''
 def shell(route):
     rows=''.join(f'<a href="{link(r)}">{icon(i)}{n}</a>' for (r,n),i in zip(names.items(),icons))
     return f'''<div class="shell" id="dock">
     <div id="startmenu" class="win" hidden><div class="winbar">{icon('computer')}VioletHash</div>
-    <a href="{base}">{icon('computer')}Desktop</a>{rows}<hr><a href="https://x.com/testhashrun" target="_blank" rel="noopener">{icon('history')}@testhashrun</a></div>
+    <a href="{base}">{icon('computer')}Desktop</a>{rows}<hr><a href="https://x.com/VioletHashrun" target="_blank" rel="noopener">{icon('history')}@VioletHashrun</a></div>
     <button class="key" id="startKey" aria-expanded="false" aria-controls="startmenu">{icon('computer',24)}Start</button><i></i>
     <button class="key" id="taskKey">{icon('computer',19)}VioletHash</button>
     <button id="consoleKey" class="key">{icon(icons[list(names).index(route)])}{names[route]}</button>
