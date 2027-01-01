@@ -24,7 +24,7 @@ for route,title in names.items():
     target=base+route.strip('/')+'/' if route!='/' else base+'#console'
     s=s.replace('href="'+target+'">','href="'+target+'" aria-current="page">')
     s+=shell(route)
-    if route=='/':s+='<script src="/ui/rigs.js"></script><script type="module" src="/ui/room.js"></script>'
+    if route=='/':s+='<script src="/ui/rigs.js?v=violet2"></script><script type="module" src="/ui/room.js?v=violet2"></script>'
     s+='<script src="/ui/desktop.js"></script><script src="/web3.js"></script><script type="module" src="/ui/live.js"></script><script type="module" src="/ui/token.js"></script></body></html>'
     assert '@@' not in s and 'snapshot' not in s.lower()
     (folder/'index.html').write_text(s,encoding='utf8')

@@ -20,7 +20,7 @@ def desk():
       <div class="rigscroll"><div class="bench"><canvas id="benchArt" width="1000" height="334" aria-hidden="true"></canvas>{hovers}</div></div>
       <button class="key shift" aria-label="Next mining machine">{icon('next',16)}</button>
       <div class="win" id="welcome"><div class="winbar" id="dragbar">{icon('computer',21)}<b>Welcome to VioletHash</b>{controls()}</div>
-      <div class="splash"><canvas id="mast" width="520" height="156" aria-hidden="true"></canvas><div class="splash-brand"><img src="/ui/violethash.png" alt="" width="64" height="64"><strong>VioletHash</strong></div></div>
+      <div class="splash"><canvas id="mast" width="520" height="156" aria-hidden="true"></canvas><div class="splash-brand"><img src="/ui/violethash-transparent.png" alt="" width="64" height="64"><strong>VioletHash</strong></div></div>
       <div class="intro"><p>Mine in your browser.<br>Publish proofs on Solana Testnet.</p>
         <div class="keys"><a class="key primary" href="#console">{icon('computer',22)} Open miner</a><a class="key" href="{link('/payouts')}">{icon('trophy',22)} Payouts</a></div>
         <div class="links"><button type="button" class="ca" data-ca disabled>CA &nbsp; TBA</button><a href="{link('/whitepaper')}">White paper</a><a data-pump href="https://pump.fun/" target="_blank" rel="noopener">Pump.fun</a></div>

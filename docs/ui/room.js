@@ -58,6 +58,8 @@ function install(bench,solo){
   }
   p.add(new T.Mesh(g,matte))
  }
+ const caseColors=[0x8a42d8,0xae55df,0x6851de,0xcf67ca]
+ const edgeColors=[0xc084ff,0xd994fa,0xa49aff,0xffb2f1]
  const fans=[],heads=[],eyes=[],rotations=[.38,.19,-.25,-.42],colors=[0x943dff,0xb655ee,0x7b5ffc,0xca69ed]
  function fan(p,x){
   const g=group(p,x,1.31,1.12)
@@ -91,7 +93,7 @@ function install(bench,solo){
    box(base,trim,s*1.575,1.3,0,.125,1.98,2.05)
    for(let j=0;j<11;j++)box(base,0x60447c,s*1.65,.54+j*.148,0,.13,.072,1.96)
   }
-  box(base,sand,0,1.3,0,3.15,2.1,2.16);box(base,cream,0,2.29,0,3.34,.18,2.28)
+  box(base,caseColors[i],0,1.3,0,3.15,2.1,2.16);box(base,edgeColors[i],0,2.29,0,3.34,.18,2.28)
   box(base,trim,0,.46,1.1,2.83,.25,.1)
   for(let j=0;j<12;j++)box(base,black,-1.26+j*.135,.45,1.16,.069,.155,.04)
   label(base,'VH / 0'+(i+1),.88,.456,1.17,.94,.227)
@@ -105,8 +107,8 @@ function install(bench,solo){
   box(base,dark,0,2.5,0,1.65,.34,1.28)
   for(let j=0;j<3;j++)wire(base,[dark,accent,trim][j],.072,[sign*1.58,.78,-.42],[sign*(1.96+j*.08),.96,-.42],[sign*(1.88+j*.08),2.59,-.39],[sign*1.2,2.87,-.5])
   const head=group(base,0,2.62,0);heads.push(head)
-  box(head,sand,0,.77,0,2.91,1.6,1.94)
-  box(head,cream,0,1.55,0,2.92,.095,1.95)
+  box(head,caseColors[i],0,.77,0,2.91,1.6,1.94)
+  box(head,edgeColors[i],0,1.55,0,2.92,.095,1.95)
   box(head,trim,0,.78,.975,2.736,1.414,.13)
   box(head,dark,0,.78,1.052,2.59,1.31,.09)
   box(head,0x1b1026,0,.805,1.11,2.42,1.14,.067)
