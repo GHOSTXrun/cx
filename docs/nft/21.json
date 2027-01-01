@@ -1,0 +1,38 @@
+{
+  "name": "TestHash design #21",
+  "image": "21.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.5"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Lilac"
+    },
+    {
+      "trait_type": "Second body",
+      "value": "Rose"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Sand"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Pink"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Dark"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Cat"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "TestHash design #23",
+  "image": "23.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.5"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Bone"
+    },
+    {
+      "trait_type": "Second body",
+      "value": "Graphite"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Sand"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Ice"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Dark"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Cactus"
+    }
+  ]
+}

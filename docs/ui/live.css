@@ -1,0 +1,103 @@
+.workwin .longKey{overflow-wrap:anywhere;word-break:break-all;max-width:100%;font:15px/1.55 Consolas,monospace}
+.workwin #tokenDesk .grid{grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr))}
+.workwin #tokenDesk .tools,.workwin #board .tools,.workwin #flow .tools{gap:16px}
+.workwin #flow .next{margin-top:32px}
+.workwin [data-read],.workwin #archiveState{color:var(--soft);font-size:14px;margin:9px 0}
+.workwin [data-page=analytics] .grid.fit,.workwin #tokenDesk .grid,.workwin #sums{display:grid;grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:18px 24px}
+.workwin [data-page=analytics] .grid.fit div,.workwin #sums div,.workwin #tokenDesk .grid div{min-width:0;text-align:left}
+.workwin .grid dd,.workwin .grid dt,.workwin .facts dd,.workwin .facts dt,.workwin #claimDue,.workwin a.longKey{white-space:normal;word-break:normal;overflow-wrap:anywhere;min-width:0}
+.workwin [data-page=analytics] .grid.fit dd,.workwin #sums dd{font-size:23px}
+.workwin #flow .tools,.workwin #flow p,.workwin [data-page=analytics] p,.workwin #flow a,.workwin #board a,.workwin #board p{white-space:normal;overflow-wrap:anywhere;min-width:0}
+.workwin #flow .tools a.longKey{display:block;word-break:break-all;width:100%}
+.workwin #claimDue{font-size:clamp(25px,7vw,36px)}
+@media(max-width:620px){
+ .workwin [data-page=analytics] .grid.fit,.workwin #sums,.workwin #tokenDesk .grid{grid-template-columns:1fr;gap:10px}
+ .workwin [data-page=analytics] .grid.fit div,.workwin #sums div,.workwin #tokenDesk .grid div{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px;justify-content:space-between}
+ .workwin [data-page=analytics] .grid.fit dd,.workwin #sums dd,.workwin #tokenDesk dd{font-size:19px}
+}
+.paperwin a,.paperwin td,.paperwin p{overflow-wrap:anywhere;min-width:0}
+#choices{display:grid;gap:8px;margin-bottom:10px}
+#choices .key{width:100%;justify-content:flex-start}
+#walletInfo .inside{max-height:72vh;overflow:auto}
+#feedback,.service,#purpose,#publishStatus,#verdict,#walletInfo .key,.workwin dd,.workwin code{overflow-wrap:anywhere}
+#purpose,.workwin #receipts .read{font-size:15px;line-height:1.35;margin:8px 0}
+.workwin .tools,#wallets{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.workwin .tools button,#wallets button,.workwin #export,.workwin #older,.workwin #get{background:var(--face);box-shadow:var(--lift);min-height:34px;padding:6px 11px;font-weight:bold;color:var(--ink);font-size:15px}
+.workwin button:disabled{cursor:not-allowed;opacity:.65}
+#signature{flex:1;min-width:180px}
+#verdict,#publishStatus,#payNote,#burnStatus{margin:12px 0;line-height:1.4}
+#verdict:empty,#publishStatus:empty{display:none}
+#verify,#receipts,#catalog{scroll-margin-top:12px}
+.workwin .curve,.workwin .chart{min-height:90px;height:auto;display:flex;flex-direction:column;justify-content:center;color:var(--soft);font-size:15px}
+.timeline{height:100px;display:flex;gap:2px;align-items:flex-end;border-bottom:1px solid #6b6048}
+.timeline button{flex:1;min-width:0;min-height:1px;padding:0;background:var(--bar);box-shadow:none}
+.timeline button:hover,.timeline button:focus{background:#ac6338}
+#machineGrid button[hidden]{display:none!important}
+.workwin #mineStatus,.workwin #chance{white-space:normal;font-size:15px}
+.workwin .say{height:auto;min-height:45px}
+#publish:not(:disabled){background:var(--bar);color:#fff}
+#gpu[aria-pressed=true]{background:var(--bar);color:white}
+@media(max-width:760px){.spatial .station span{font-size:13px}.workwin .tools{gap:10px}#signature{flex:1 0 100%;min-width:0}#wallets button{font-size:14px}}
+@media print{#dock,#walletInfo,.workbar,.get,.paperwin nav{display:none!important}html,body,body:before,.workwin,.paperwin,.paperwin *{background:white!important;color:#171717!important;box-shadow:none!important}body:before{display:none}.workwin,.paperwin main,.paperwin .in{display:block!important;margin:0!important;padding:0!important;width:100%!important;max-width:none!important}.paperwin h2{break-after:avoid}.paperwin table,tr,.paperwin p{break-inside:avoid}}
+
+html[data-at=ranking] #payouts>h2 .full,html[data-at=ranking] #payouts>.two>div:first-child{display:none!important}
+html[data-at=ranking] #payouts>h2 .trial{display:inline!important}
+html[data-at=ranking] #payouts>.two{display:block}
+html[data-at=ranking] #board{max-width:860px}
+#purpose{font-size:16px}
+#guest,.workwin #wallets button{white-space:normal}
+.workwin #wallets{display:flex!important}
+#doneList li{font-size:14px;min-width:118px}
+#choices .key{white-space:normal}
+.workwin .curve .timeline button{cursor:pointer}
+#localRows td{white-space:nowrap}
+#localRows td:last-child{text-align:right}
+.paperwin nav[aria-label=Contents]{max-width:100%;overflow:auto}
+@media(max-width:760px){.paperwin nav[aria-label=Contents]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row!important;gap:6px}.paperwin nav[aria-label=Contents] a{white-space:normal!important;line-height:1.25;text-align:left;justify-content:start}}
+
+@media(min-width:761px) and (max-width:950px){#desktop .bench{min-width:0;width:100%}#desktop .shift{display:none}}
+@media(max-width:520px){.workwin #sheet{max-width:205px;margin:auto}.workwin .hero .in{padding-top:18px}.workwin #purpose{font-size:14px}.workwin .hero h1{font-size:36px}}
+@media(hover:none){.shell .station span{opacity:1;font-size:12px;padding:2px 6px;transform:translateY(-80%)}}
+#meter{transition:width .21s linear}
+#machineGrid button{cursor:pointer}
+
+#desktop .links .ca{font:inherit;background:transparent;box-shadow:var(--sink);color:var(--ink);white-space:pre;min-height:30px;opacity:1;padding:5px 10px}
+#desktop .links .ca:not(:disabled){cursor:copy}
+#desktop .links .ca:not(:disabled):hover{background:#ebe4d2}
+#desktop .links .ca:disabled{cursor:default}
+@media(max-width:480px){#desktop .links{gap:9px;font-size:13px}#desktop .links .ca{padding:4px 6px}}
+@media(max-width:360px){#desktop .links{gap:6px;font-size:12px}#desktop .links .ca{padding:3px}}
+
+#stage #sheet{display:block;position:relative;width:min(100%,580px);max-width:100%;aspect-ratio:6/5;margin:0 auto}
+#sheet>img{display:block;width:100%;height:auto}
+#sheet.spatial>img{visibility:hidden}
+.workwin #stage figcaption{display:grid;gap:12px;justify-content:stretch;padding:0;margin:12px auto 0;width:min(100%,440px)}
+#proofPanel{background:#302f26;border:4px solid #b2a98d;padding:9px 12px 12px;color:#f4e8cd;box-shadow:var(--sink)}
+.proofHead{display:flex;align-items:center;justify-content:space-between;font-size:16px;line-height:1.3;margin-bottom:8px}
+#lights{display:grid;grid-template-columns:repeat(30,1fr);gap:3px}
+#lights i{display:block;height:13px;background:#595446;border-top:1px solid #201e17}
+#lights .own{background:#83c4f4}
+#lights .ok{background:#8ede89}
+#lights .no{background:#ee764c}
+#sheet.working+figcaption #motor{color:#b6e598}
+#stage .legend{justify-content:center;flex-wrap:wrap;gap:16px}
+#stage .legend .own:before{background:#60a6da}
+#stage .legend .ok:before{background:#5eaa5d}
+#stage .legend .no:before{background:#db6846}
+@media(max-width:860px){.workwin #stage #sheet{width:min(100%,280px)}#stage .legend{font-size:13px;gap:11px}.workwin #stage figcaption{gap:7px;margin-top:2px}#proofPanel{padding:5px 8px 7px}.proofHead{font-size:13px;margin-bottom:5px}#lights i{height:8px}#lights{gap:2px}}
+@media(max-width:540px){.workwin #stage #sheet{width:min(100%,216px)}.workwin #stage{width:100%;margin-top:4px}.workwin #stage .legend{display:flex;gap:10px}}
+
+@media(min-width:861px){
+ .workwin #stage{align-self:start;justify-self:center;margin-top:0}
+ .workwin #stage #sheet{width:min(100%,clamp(395px,calc(100svh - 325px),580px))}
+}
+@media(max-width:540px){
+ .workwin .hero .in{padding-top:10px}
+ .workwin #payout{min-height:38px;height:38px}
+ .workwin #mineForm{margin-top:9px}
+ .workwin #wallets{margin:7px 0}
+ .workwin #startStop{height:44px;min-height:44px;margin-top:7px}
+ .workwin #purpose{font-size:14px;margin:6px 0}
+ .workwin #stage #sheet{width:min(100%,210px)}
+ .workwin .hero h1{font-size:32px}
+}
