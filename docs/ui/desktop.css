@@ -4,7 +4,7 @@
 :root{--face:#c6bda8;--ink:#211f19;--main:#394e33;--bar:#35462f;--paper:#e8e2d3;--line:#968b74;--soft:#484433;--field:#faf8ed;--shade:#cec5b2;--lift:inset -1px -1px #28231e,inset 1px 1px #fffdf3,inset -2px -2px #827864,inset 2px 2px #e8e1ca;--sink:inset -1px -1px white,inset 1px 1px #7b715e,inset -2px -2px #ece3cc,inset 2px 2px #322e25;--deskfont:Desktop,Tahoma,Arial,sans-serif;--display:Jersey,monospace;--dock:46px}
 html{background:#5c5940;scroll-padding-top:12px}
 body{background:transparent;min-height:100svh;margin:0;padding:0 0 calc(var(--dock) + 18px);isolation:isolate;overflow-x:clip}
-body:before{content:"";z-index:-1;position:fixed;inset:0;background:url(office.webp) center center/100% 100% no-repeat}
+body:before{content:"";z-index:-1;position:fixed;inset:0;background:#201326 url(violet-workshop.png) center center/cover no-repeat}
 .shell,.shell *{box-sizing:border-box}
 .shell{font:16px/1.25 var(--deskfont);color:var(--ink);text-align:left;letter-spacing:normal}
 .shell button,.shell a{cursor:pointer;touch-action:manipulation;color:inherit;text-decoration:none;letter-spacing:0;border:0;background:none;font:inherit;display:flex;align-items:center;justify-content:center;gap:7px;padding:0;margin:0;border-radius:0;min-height:0}
@@ -31,7 +31,7 @@ body:before{content:"";z-index:-1;position:fixed;inset:0;background:url(office.w
 .winbar>button,.winbar>a{margin-left:auto}
 #welcome{position:absolute;z-index:4;top:clamp(16px,calc((100% - var(--benchW)*.264 - 370px)/2),14%);left:50%;width:clamp(440px,min(43vw,62vh),645px);transform:translate(calc(-50% + var(--x,0px)),var(--y,0px))}
 #dragbar{cursor:move;touch-action:none}
-.splash{position:relative;isolation:isolate;margin:4px auto 0;aspect-ratio:3.1;width:100%;background:#4c4831 url(office.webp) 50% 43%/100% auto;box-shadow:var(--sink);overflow:hidden;display:grid;place-items:center}
+.splash{position:relative;isolation:isolate;margin:4px auto 0;aspect-ratio:3.1;width:100%;background:#26172f url(violet-workshop.png) 50% 43%/cover no-repeat;box-shadow:var(--sink);overflow:hidden;display:grid;place-items:center}
 .splash canvas{position:absolute;width:100%;height:100%;z-index:-1;inset:0;image-rendering:pixelated}
 .splash strong{font:400 clamp(48px,4.6vw,73px)/1 var(--display);text-shadow:3px 3px #221d14,-2px -2px #221d14,2px -2px #221d14,-2px 2px #221d14,0 4px 0 #221d14;color:#fffbea;letter-spacing:.01em;transform:translateY(9%);padding:0 14px 2px;background:#2521169c}
 .intro{display:flex;flex-direction:column;align-items:center;gap:12px;padding:11px 3px 15px;text-align:center}
@@ -127,7 +127,7 @@ body:before{content:"";z-index:-1;position:fixed;inset:0;background:url(office.w
  .workwin .in{padding-inline:19px}
 }
 @media(max-width:760px){
- body:before{background-image:url(narrow.webp)}
+ body:before{background-image:url(violet-workshop.png)}
  #desktop{height:calc(100svh - var(--dock));min-height:713px}
  .quick{top:10px;right:12px;flex-direction:row}
  .shell .quick .key{font-size:14px;min-height:33px;padding:4px 10px}
